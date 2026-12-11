@@ -31824,5 +31824,462 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-11",
+    "weekly": {
+      "posting_count": 2858,
+      "coverage": {
+        "education": {
+          "known": 957,
+          "total": 2858
+        },
+        "experience": {
+          "known": 1941,
+          "total": 2858
+        },
+        "salary": {
+          "known": 92,
+          "total": 2858
+        },
+        "employer_type": {
+          "known": 1057,
+          "total": 2858
+        }
+      },
+      "top_skills": [
+        {
+          "label": "Communication",
+          "count": 326
+        },
+        {
+          "label": "Accounting",
+          "count": 103
+        },
+        {
+          "label": "Attention to detail",
+          "count": 75
+        },
+        {
+          "label": "Problem solving",
+          "count": 64
+        },
+        {
+          "label": "Creativity",
+          "count": 30
+        },
+        {
+          "label": "Teamwork",
+          "count": 29
+        },
+        {
+          "label": "Leadership",
+          "count": 27
+        },
+        {
+          "label": "Coordination",
+          "count": 20
+        },
+        {
+          "label": "Computer literacy",
+          "count": 19
+        },
+        {
+          "label": "Analytical thinking",
+          "count": 19
+        }
+      ],
+      "top_categories": [
+        {
+          "label": "Professional, scientific and technical activities",
+          "count": 754
+        },
+        {
+          "label": "Financial and insurance activities",
+          "count": 316
+        },
+        {
+          "label": "Transportation and storage",
+          "count": 155
+        },
+        {
+          "label": "Human health and social work activities",
+          "count": 142
+        },
+        {
+          "label": "Construction",
+          "count": 97
+        },
+        {
+          "label": "Wholesale and retail trade",
+          "count": 86
+        },
+        {
+          "label": "Public administration and defence",
+          "count": 85
+        },
+        {
+          "label": "Accommodation and food service activities",
+          "count": 83
+        },
+        {
+          "label": "Manufacturing",
+          "count": 81
+        },
+        {
+          "label": "Administrative and support service activities",
+          "count": 75
+        }
+      ],
+      "top_jobs": [
+        {
+          "label": "Professionals",
+          "count": 963
+        },
+        {
+          "label": "Managers",
+          "count": 352
+        },
+        {
+          "label": "Service and sales workers",
+          "count": 229
+        },
+        {
+          "label": "Technicians and associate professionals",
+          "count": 201
+        },
+        {
+          "label": "Clerical support workers",
+          "count": 78
+        },
+        {
+          "label": "Craft and related trades workers",
+          "count": 60
+        },
+        {
+          "label": "Plant and machine operators, and assemblers",
+          "count": 48
+        },
+        {
+          "label": "Elementary occupations",
+          "count": 20
+        },
+        {
+          "label": "Skilled agricultural, forestry and fishery workers",
+          "count": 3
+        }
+      ],
+      "top_locations": [
+        {
+          "label": "Addis Ababa, Addis Ababa",
+          "count": 1694
+        },
+        {
+          "label": "Job Type On Site, Region not identified",
+          "count": 419
+        },
+        {
+          "label": "Unspecified",
+          "count": 95
+        },
+        {
+          "label": "NC, Oromia",
+          "count": 52
+        },
+        {
+          "label": "Arba Minch, South Ethiopia",
+          "count": 29
+        },
+        {
+          "label": "NC, Dire Dawa",
+          "count": 28
+        },
+        {
+          "label": "Full Time, Region not identified",
+          "count": 28
+        },
+        {
+          "label": "NC, Amhara",
+          "count": 27
+        },
+        {
+          "label": "Hawassa, Sidama",
+          "count": 26
+        },
+        {
+          "label": "NC, Gambela",
+          "count": 23
+        }
+      ],
+      "top_employers": [
+        {
+          "label": "Samaritan's Purse",
+          "count": 83
+        },
+        {
+          "label": "Yotek Construction",
+          "count": 51
+        },
+        {
+          "label": "Yonab Construction",
+          "count": 37
+        },
+        {
+          "label": "Addis Ababa University Main Campus",
+          "count": 32
+        },
+        {
+          "label": "Amg Holdings",
+          "count": 29
+        },
+        {
+          "label": "Sos Children's Villages in Ethiopia",
+          "count": 25
+        },
+        {
+          "label": "Ethiopian Skylight Hotel",
+          "count": 24
+        },
+        {
+          "label": "Bershacon Construction PLC",
+          "count": 21
+        },
+        {
+          "label": "United Nations High Commissioner for Refugees",
+          "count": 21
+        },
+        {
+          "label": "Alle School of Fine Arts & Design Addis Ababa University",
+          "count": 20
+        }
+      ]
+    },
+    "monthly": {
+      "posting_count": 10343,
+      "coverage": {
+        "education": {
+          "known": 3943,
+          "total": 10343
+        },
+        "experience": {
+          "known": 6516,
+          "total": 10343
+        },
+        "salary": {
+          "known": 627,
+          "total": 10343
+        },
+        "employer_type": {
+          "known": 3825,
+          "total": 10343
+        }
+      },
+      "top_skills": [
+        {
+          "label": "Communication",
+          "count": 1536
+        },
+        {
+          "label": "Attention to detail",
+          "count": 506
+        },
+        {
+          "label": "Problem solving",
+          "count": 500
+        },
+        {
+          "label": "Accounting",
+          "count": 453
+        },
+        {
+          "label": "Office",
+          "count": 219
+        },
+        {
+          "label": "Teamwork",
+          "count": 190
+        },
+        {
+          "label": "Decision-making",
+          "count": 188
+        },
+        {
+          "label": "Adaptability",
+          "count": 152
+        },
+        {
+          "label": "Leadership",
+          "count": 119
+        },
+        {
+          "label": "Creativity",
+          "count": 118
+        }
+      ],
+      "top_categories": [
+        {
+          "label": "Professional, scientific and technical activities",
+          "count": 2658
+        },
+        {
+          "label": "Financial and insurance activities",
+          "count": 1170
+        },
+        {
+          "label": "Human health and social work activities",
+          "count": 559
+        },
+        {
+          "label": "Transportation and storage",
+          "count": 525
+        },
+        {
+          "label": "Wholesale and retail trade",
+          "count": 407
+        },
+        {
+          "label": "Information and communication",
+          "count": 321
+        },
+        {
+          "label": "Public administration and defence",
+          "count": 314
+        },
+        {
+          "label": "Education",
+          "count": 298
+        },
+        {
+          "label": "Manufacturing",
+          "count": 290
+        },
+        {
+          "label": "Administrative and support service activities",
+          "count": 277
+        }
+      ],
+      "top_jobs": [
+        {
+          "label": "Professionals",
+          "count": 3478
+        },
+        {
+          "label": "Managers",
+          "count": 1178
+        },
+        {
+          "label": "Service and sales workers",
+          "count": 870
+        },
+        {
+          "label": "Technicians and associate professionals",
+          "count": 729
+        },
+        {
+          "label": "Clerical support workers",
+          "count": 304
+        },
+        {
+          "label": "Craft and related trades workers",
+          "count": 196
+        },
+        {
+          "label": "Plant and machine operators, and assemblers",
+          "count": 159
+        },
+        {
+          "label": "Elementary occupations",
+          "count": 54
+        },
+        {
+          "label": "Skilled agricultural, forestry and fishery workers",
+          "count": 4
+        }
+      ],
+      "top_locations": [
+        {
+          "label": "Addis Ababa, Addis Ababa",
+          "count": 6078
+        },
+        {
+          "label": "Job Type On Site, Region not identified",
+          "count": 1308
+        },
+        {
+          "label": "NC, Oromia",
+          "count": 342
+        },
+        {
+          "label": "Job Type Onsite, Region not identified",
+          "count": 339
+        },
+        {
+          "label": "Unspecified",
+          "count": 328
+        },
+        {
+          "label": "Adama, Oromia",
+          "count": 110
+        },
+        {
+          "label": "NC, Dire Dawa",
+          "count": 101
+        },
+        {
+          "label": "NC, Amhara",
+          "count": 100
+        },
+        {
+          "label": "Full Time, Region not identified",
+          "count": 99
+        },
+        {
+          "label": "Hawassa, Sidama",
+          "count": 71
+        }
+      ],
+      "top_employers": [
+        {
+          "label": "Samaritan's Purse",
+          "count": 83
+        },
+        {
+          "label": "World Vision Ethiopia",
+          "count": 80
+        },
+        {
+          "label": "Amg Holdings",
+          "count": 78
+        },
+        {
+          "label": "El-hadar Engineering PLC",
+          "count": 66
+        },
+        {
+          "label": "Sos Children's Villages in Ethiopia",
+          "count": 65
+        },
+        {
+          "label": "Medical Teams International",
+          "count": 53
+        },
+        {
+          "label": "Amg Holdings PLC",
+          "count": 51
+        },
+        {
+          "label": "Yotek Construction",
+          "count": 51
+        },
+        {
+          "label": "Canonical",
+          "count": 46
+        },
+        {
+          "label": "United Nations High Commissioner for Refugees",
+          "count": 46
+        }
+      ]
+    }
   }
 ]
