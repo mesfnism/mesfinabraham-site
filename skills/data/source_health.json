@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26 12:20:26 UTC",
+  "generated_at": "2026-12-27 12:28:49 UTC",
   "stalled_streak_threshold": 3,
   "sources": [
     {
       "source": "EthioJobs",
       "status": "active",
-      "total_runs_logged": 106,
-      "last_run_timestamp_utc": "2026-12-26 12:13:45 UTC",
-      "last_run_new_postings": 63,
+      "total_runs_logged": 107,
+      "last_run_timestamp_utc": "2026-12-27 12:22:40 UTC",
+      "last_run_new_postings": 6,
       "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 494,
-      "current_total_postings": 8394,
+      "new_postings_last_5_runs": 389,
+      "current_total_postings": 8400,
       "note": ""
     },
     {
       "source": "HaHuJobs",
       "status": "stalled",
-      "total_runs_logged": 102,
-      "last_run_timestamp_utc": "2026-12-26 12:14:12 UTC",
+      "total_runs_logged": 103,
+      "last_run_timestamp_utc": "2026-12-27 12:23:07 UTC",
       "last_run_new_postings": 0,
-      "consecutive_zero_new_runs": 13,
+      "consecutive_zero_new_runs": 14,
       "new_postings_last_5_runs": 0,
       "current_total_postings": 10500,
-      "note": "No new postings logged across the last 13 consecutive runs. This may reflect a genuinely exhausted source, or a pipeline problem worth investigating directly against the live site."
+      "note": "No new postings logged across the last 14 consecutive runs. This may reflect a genuinely exhausted source, or a pipeline problem worth investigating directly against the live site."
     },
     {
       "source": "ReporterJobs",
@@ -49,107 +49,108 @@
     {
       "source": "DevNetJobs",
       "status": "active",
-      "total_runs_logged": 101,
-      "last_run_timestamp_utc": "2026-12-26 12:14:46 UTC",
+      "total_runs_logged": 102,
+      "last_run_timestamp_utc": "2026-12-27 12:23:43 UTC",
       "last_run_new_postings": 1,
       "consecutive_zero_new_runs": 0,
       "new_postings_last_5_runs": 4,
-      "current_total_postings": 55,
+      "current_total_postings": 56,
       "note": ""
     },
     {
       "source": "HarmeeJobs",
       "status": "active",
-      "total_runs_logged": 101,
-      "last_run_timestamp_utc": "2026-12-26 12:14:53 UTC",
-      "last_run_new_postings": 20,
+      "total_runs_logged": 102,
+      "last_run_timestamp_utc": "2026-12-27 12:23:46 UTC",
+      "last_run_new_postings": 2,
       "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 39,
-      "current_total_postings": 600,
+      "new_postings_last_5_runs": 36,
+      "current_total_postings": 602,
       "note": ""
     },
     {
       "source": "ElelanaJobs",
       "status": "active",
-      "total_runs_logged": 94,
-      "last_run_timestamp_utc": "2026-12-26 12:15:03 UTC",
-      "last_run_new_postings": 4,
+      "total_runs_logged": 95,
+      "last_run_timestamp_utc": "2026-12-27 12:23:57 UTC",
+      "last_run_new_postings": 5,
       "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 19,
-      "current_total_postings": 110,
+      "new_postings_last_5_runs": 20,
+      "current_total_postings": 115,
       "note": ""
     },
     {
       "source": "KebenaJobs",
       "status": "stalled",
-      "total_runs_logged": 92,
-      "last_run_timestamp_utc": "2026-12-26 12:15:06 UTC",
+      "total_runs_logged": 93,
+      "last_run_timestamp_utc": "2026-12-27 12:24:00 UTC",
       "last_run_new_postings": 0,
-      "consecutive_zero_new_runs": 33,
+      "consecutive_zero_new_runs": 34,
       "new_postings_last_5_runs": 0,
       "current_total_postings": 8,
-      "note": "No new postings logged across the last 33 consecutive runs. This may reflect a genuinely exhausted source, or a pipeline problem worth investigating directly against the live site."
+      "note": "No new postings logged across the last 34 consecutive runs. This may reflect a genuinely exhausted source, or a pipeline problem worth investigating directly against the live site."
     },
     {
       "source": "Afriworket",
       "status": "active",
-      "total_runs_logged": 94,
-      "last_run_timestamp_utc": "2026-12-26 12:15:59 UTC",
-      "last_run_new_postings": 47,
+      "total_runs_logged": 95,
+      "last_run_timestamp_utc": "2026-12-27 12:24:42 UTC",
+      "last_run_new_postings": 36,
       "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 286,
-      "current_total_postings": 5253,
+      "new_postings_last_5_runs": 287,
+      "current_total_postings": 5289,
       "note": ""
     },
     {
       "source": "GeezJobs",
-      "status": "active",
-      "total_runs_logged": 92,
-      "last_run_timestamp_utc": "2026-12-26 12:16:13 UTC",
-      "last_run_new_postings": 6,
-      "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 59,
+      "status": "quiet",
+      "total_runs_logged": 93,
+      "last_run_timestamp_utc": "2026-12-27 12:24:46 UTC",
+      "last_run_new_postings": 0,
+      "consecutive_zero_new_runs": 1,
+      "new_postings_last_5_runs": 42,
       "current_total_postings": 1100,
-      "note": ""
+      "note": "The most recent run added no new postings, but this has not yet repeated enough times to call it stalled."
     },
     {
       "source": "NGOJobs",
-      "status": "active",
-      "total_runs_logged": 88,
-      "last_run_timestamp_utc": "2026-12-26 12:17:07 UTC",
-      "last_run_new_postings": 28,
-      "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 99,
+      "status": "quiet",
+      "total_runs_logged": 89,
+      "last_run_timestamp_utc": "2026-12-27 12:25:02 UTC",
+      "last_run_new_postings": 0,
+      "consecutive_zero_new_runs": 1,
+      "new_postings_last_5_runs": 62,
       "current_total_postings": 1649,
-      "note": ""
+      "note": "The most recent run added no new postings, but this has not yet repeated enough times to call it stalled."
     },
     {
       "source": "ReliefWeb",
-      "status": "quiet",
-      "total_runs_logged": 85,
-      "last_run_timestamp_utc": "2026-12-26 12:17:08 UTC",
+      "status": "stalled",
+      "total_runs_logged": 86,
+      "last_run_timestamp_utc": "2026-12-27 12:25:03 UTC",
       "last_run_new_postings": 0,
-      "consecutive_zero_new_runs": 2,
-      "new_postings_last_5_runs": 6,
+      "consecutive_zero_new_runs": 3,
+      "new_postings_last_5_runs": 3,
       "current_total_postings": 78,
-      "note": "The most recent run added no new postings, but this has not yet repeated enough times to call it stalled."
+      "note": "No new postings logged across the last 3 consecutive runs. This may reflect a genuinely exhausted source, or a pipeline problem worth investigating directly against the live site."
     },
     {
       "source": "GoogleJobs",
       "status": "active",
-      "total_runs_logged": 80,
-      "last_run_timestamp_utc": "2026-12-26 12:17:08 UTC",
+      "total_runs_logged": 81,
+      "last_run_timestamp_utc": "2026-12-27 12:25:03 UTC",
       "last_run_new_postings": 8,
       "consecutive_zero_new_runs": 0,
-      "new_postings_last_5_runs": 63,
-      "current_total_postings": 1641,
+      "new_postings_last_5_runs": 56,
+      "current_total_postings": 1649,
       "note": ""
     }
   ],
   "summary": {
     "stalled_sources": [
       "HaHuJobs",
-      "KebenaJobs"
+      "KebenaJobs",
+      "ReliefWeb"
     ],
     "sources_with_no_data_yet": []
   }
