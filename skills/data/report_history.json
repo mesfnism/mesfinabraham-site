@@ -41413,5 +41413,462 @@
         }
       ]
     }
+  },
+  {
+    "date": "2027-01-02",
+    "weekly": {
+      "posting_count": 1997,
+      "coverage": {
+        "education": {
+          "known": 1465,
+          "total": 1997
+        },
+        "experience": {
+          "known": 1209,
+          "total": 1997
+        },
+        "salary": {
+          "known": 41,
+          "total": 1997
+        },
+        "employer_type": {
+          "known": 875,
+          "total": 1997
+        }
+      },
+      "top_skills": [
+        {
+          "label": "Attention to detail",
+          "count": 703
+        },
+        {
+          "label": "Communication",
+          "count": 637
+        },
+        {
+          "label": "Problem solving",
+          "count": 423
+        },
+        {
+          "label": "Time management",
+          "count": 388
+        },
+        {
+          "label": "Technical Knowledge",
+          "count": 325
+        },
+        {
+          "label": "Strategic Thinking",
+          "count": 220
+        },
+        {
+          "label": "Accounting",
+          "count": 107
+        },
+        {
+          "label": "Leadership",
+          "count": 70
+        },
+        {
+          "label": "Analytical thinking",
+          "count": 65
+        },
+        {
+          "label": "Defensive Driving & Road Safety",
+          "count": 55
+        }
+      ],
+      "top_categories": [
+        {
+          "label": "Construction",
+          "count": 447
+        },
+        {
+          "label": "Professional, scientific and technical activities",
+          "count": 247
+        },
+        {
+          "label": "Financial and insurance activities",
+          "count": 150
+        },
+        {
+          "label": "Wholesale and retail trade",
+          "count": 116
+        },
+        {
+          "label": "Manufacturing",
+          "count": 105
+        },
+        {
+          "label": "Human health and social work activities",
+          "count": 55
+        },
+        {
+          "label": "Transportation and storage",
+          "count": 51
+        },
+        {
+          "label": "Administrative and support service activities",
+          "count": 37
+        },
+        {
+          "label": "Public administration and defence",
+          "count": 35
+        },
+        {
+          "label": "Agriculture, forestry and fishing",
+          "count": 31
+        }
+      ],
+      "top_jobs": [
+        {
+          "label": "Professionals",
+          "count": 577
+        },
+        {
+          "label": "Managers",
+          "count": 207
+        },
+        {
+          "label": "Service and sales workers",
+          "count": 177
+        },
+        {
+          "label": "Technicians and associate professionals",
+          "count": 130
+        },
+        {
+          "label": "Craft and related trades workers",
+          "count": 77
+        },
+        {
+          "label": "Plant and machine operators, and assemblers",
+          "count": 74
+        },
+        {
+          "label": "Clerical support workers",
+          "count": 63
+        },
+        {
+          "label": "Elementary occupations",
+          "count": 20
+        },
+        {
+          "label": "Skilled agricultural, forestry and fishery workers",
+          "count": 1
+        }
+      ],
+      "top_locations": [
+        {
+          "label": "Addis Ababa, Addis Ababa",
+          "count": 1016
+        },
+        {
+          "label": "Job Type On Site, Region not identified",
+          "count": 388
+        },
+        {
+          "label": "Project Based, Region not identified",
+          "count": 147
+        },
+        {
+          "label": "Unspecified",
+          "count": 51
+        },
+        {
+          "label": "NC, Oromia",
+          "count": 26
+        },
+        {
+          "label": "Full Time, Region not identified",
+          "count": 24
+        },
+        {
+          "label": "NC, Dire Dawa",
+          "count": 21
+        },
+        {
+          "label": "NC, Amhara",
+          "count": 20
+        },
+        {
+          "label": "On Site, Region not identified",
+          "count": 14
+        },
+        {
+          "label": "Project Based, Addis Ababa",
+          "count": 12
+        }
+      ],
+      "top_employers": [
+        {
+          "label": "Melcon Construction PLC",
+          "count": 63
+        },
+        {
+          "label": "\u1260\u12a2\u1275\u12ee\u1335\u12eb \u12e8\u1274\u12ad\u1292\u12ad \u120d\u1215\u1240\u1275 \u12a2\u1295\u1235\u1272\u1275\u12e9\u1275\u1363 \u12e8\u1274\u12ad\u1296\u1262\u12da\u12eb \u12a2\u1295\u12f1\u1235\u1275\u122a",
+          "count": 48
+        },
+        {
+          "label": "Tnt Construction & Trading",
+          "count": 34
+        },
+        {
+          "label": "Orchid Business Group P.l.c",
+          "count": 33
+        },
+        {
+          "label": "Elhadar Engineering P.l.c",
+          "count": 31
+        },
+        {
+          "label": "Holeta Steel and Nail Factory P.l.c",
+          "count": 31
+        },
+        {
+          "label": "Grand African Trading P.l.c",
+          "count": 28
+        },
+        {
+          "label": "Yencomad Construction P.l.c",
+          "count": 23
+        },
+        {
+          "label": "Robibon Construction",
+          "count": 23
+        },
+        {
+          "label": "Yonab Construction",
+          "count": 22
+        }
+      ]
+    },
+    "monthly": {
+      "posting_count": 8505,
+      "coverage": {
+        "education": {
+          "known": 4091,
+          "total": 8505
+        },
+        "experience": {
+          "known": 4483,
+          "total": 8505
+        },
+        "salary": {
+          "known": 198,
+          "total": 8505
+        },
+        "employer_type": {
+          "known": 3274,
+          "total": 8505
+        }
+      },
+      "top_skills": [
+        {
+          "label": "Communication",
+          "count": 1883
+        },
+        {
+          "label": "Attention to detail",
+          "count": 1043
+        },
+        {
+          "label": "Problem solving",
+          "count": 746
+        },
+        {
+          "label": "Accounting",
+          "count": 426
+        },
+        {
+          "label": "Time management",
+          "count": 423
+        },
+        {
+          "label": "Technical Knowledge",
+          "count": 325
+        },
+        {
+          "label": "Strategic Thinking",
+          "count": 227
+        },
+        {
+          "label": "Leadership",
+          "count": 159
+        },
+        {
+          "label": "Office",
+          "count": 146
+        },
+        {
+          "label": "Teamwork",
+          "count": 144
+        }
+      ],
+      "top_categories": [
+        {
+          "label": "Professional, scientific and technical activities",
+          "count": 1773
+        },
+        {
+          "label": "Financial and insurance activities",
+          "count": 899
+        },
+        {
+          "label": "Construction",
+          "count": 600
+        },
+        {
+          "label": "Wholesale and retail trade",
+          "count": 401
+        },
+        {
+          "label": "Human health and social work activities",
+          "count": 361
+        },
+        {
+          "label": "Transportation and storage",
+          "count": 359
+        },
+        {
+          "label": "Manufacturing",
+          "count": 261
+        },
+        {
+          "label": "Administrative and support service activities",
+          "count": 240
+        },
+        {
+          "label": "Public administration and defence",
+          "count": 213
+        },
+        {
+          "label": "Information and communication",
+          "count": 195
+        }
+      ],
+      "top_jobs": [
+        {
+          "label": "Professionals",
+          "count": 2641
+        },
+        {
+          "label": "Managers",
+          "count": 965
+        },
+        {
+          "label": "Service and sales workers",
+          "count": 826
+        },
+        {
+          "label": "Technicians and associate professionals",
+          "count": 528
+        },
+        {
+          "label": "Clerical support workers",
+          "count": 220
+        },
+        {
+          "label": "Craft and related trades workers",
+          "count": 189
+        },
+        {
+          "label": "Plant and machine operators, and assemblers",
+          "count": 158
+        },
+        {
+          "label": "Elementary occupations",
+          "count": 52
+        },
+        {
+          "label": "Skilled agricultural, forestry and fishery workers",
+          "count": 8
+        }
+      ],
+      "top_locations": [
+        {
+          "label": "Addis Ababa, Addis Ababa",
+          "count": 4583
+        },
+        {
+          "label": "Job Type On Site, Region not identified",
+          "count": 1707
+        },
+        {
+          "label": "Unspecified",
+          "count": 351
+        },
+        {
+          "label": "NC, Oromia",
+          "count": 175
+        },
+        {
+          "label": "Project Based, Region not identified",
+          "count": 147
+        },
+        {
+          "label": "Full Time, Region not identified",
+          "count": 105
+        },
+        {
+          "label": "NC, Amhara",
+          "count": 93
+        },
+        {
+          "label": "NC, Tigray",
+          "count": 78
+        },
+        {
+          "label": "NC, Dire Dawa",
+          "count": 65
+        },
+        {
+          "label": "Adama, Oromia",
+          "count": 58
+        }
+      ],
+      "top_employers": [
+        {
+          "label": "Samaritan's Purse",
+          "count": 121
+        },
+        {
+          "label": "Melcon Construction PLC",
+          "count": 64
+        },
+        {
+          "label": "Yonab Construction",
+          "count": 59
+        },
+        {
+          "label": "Amg Holdings",
+          "count": 51
+        },
+        {
+          "label": "Yotek Construction",
+          "count": 51
+        },
+        {
+          "label": "\u1260\u12a2\u1275\u12ee\u1335\u12eb \u12e8\u1274\u12ad\u1292\u12ad \u120d\u1215\u1240\u1275 \u12a2\u1295\u1235\u1272\u1275\u12e9\u1275\u1363 \u12e8\u1274\u12ad\u1296\u1262\u12da\u12eb \u12a2\u1295\u12f1\u1235\u1275\u122a",
+          "count": 48
+        },
+        {
+          "label": "World Vision Ethiopia",
+          "count": 44
+        },
+        {
+          "label": "Addis Ababa University",
+          "count": 35
+        },
+        {
+          "label": "World Vision International",
+          "count": 35
+        },
+        {
+          "label": "Tnt Construction & Trading",
+          "count": 34
+        }
+      ]
+    }
   }
 ]
